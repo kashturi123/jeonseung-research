@@ -1,0 +1,8 @@
+{
+  "name": "Jeonseung Research",
+  "description": "Biotechnology research-paper intelligence tool by Jeonseung Biotech. Understand the research, compare experimental evidence, and verify scientific claims with grounded citations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

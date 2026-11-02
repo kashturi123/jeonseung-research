@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-ivory: #F5F0E8;
+    --color-slate-blue: #263F50;
+    --color-terracotta: #B65F48;
+    --color-terracotta-hover: #9E523E;
+    --color-sage: #DCE5DE;
+    --color-sage-light: #EEF4F0;
+    --color-card-white: #FFFFFF;
+    --color-body: #30363B;
+    --color-secondary: #687078;
+    --color-border-subtle: #E2DDD4;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #F5F0E8;
+    color: #30363B;
+    line-height: 1.6;
+  }
+}
+
+.font-editorial {
+  font-family: 'Newsreader', Georgia, Cambria, 'Times New Roman', serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom editorial scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EAE4D9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C8C0B2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B65F48;
+}
+
+/* RTL International Support & Scientific Bi-directional Isolation */
+[dir="rtl"] {
+  text-align: right;
+}
+
+[dir="rtl"] .font-mono,
+[dir="rtl"] .font-mono-code,
+[dir="rtl"] pre,
+[dir="rtl"] code {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}
+
+/* Ensure gene symbols and numbers retain LTR readability */
+bdi,
+.scientific-id {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* High-fidelity Print & PDF stylesheet */
+@media print {
+  aside,
+  nav,
+  header,
+  .no-print,
+  button {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+
+  main {
+    overflow: visible !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  article {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  table, blockquote, .rounded-2xl, .rounded-3xl {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
+
